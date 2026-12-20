@@ -2,9 +2,9 @@
  "bufkit": {
   "station": "XMR",
   "file": "gfs3_xmr.buf",
-  "run": "2026-12-19T12:00Z",
-  "fetched": "2026-12-19T22:24Z",
-  "fetched_unix": 1797719084,
+  "run": "2026-12-20T00:00Z",
+  "fetched": "2026-12-20T06:46Z",
+  "fetched_unix": 1797749203,
   "ok": true,
   "error": null,
   "available": true
@@ -12,12 +12,12 @@
  "csv": {
   "site": "KTTS",
   "file": "GFS_upper_air_KTTS.csv",
-  "run": "2026-12-19T00:00Z",
-  "fetched": "2026-12-19T22:24Z",
-  "fetched_unix": 1797719084,
+  "run": "2026-12-20T00:00Z",
+  "fetched": "2026-12-20T06:46Z",
+  "fetched_unix": 1797749203,
   "ok": true,
   "error": null,
   "available": true
  },
- "generated": "2026-12-20T01:18Z"
+ "generated": "2026-12-20T06:46Z"
 }
